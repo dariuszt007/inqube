@@ -625,6 +625,11 @@
     "category": "custom",
     "color": "#0061fd"
   },
+  "2026-12-25": {
+    "text": "休み",
+    "category": "off",
+    "color": "#dc2626"
+  },
   "2027-02-04": {
     "text": "青山台中学校",
     "location": "北千里駅",
@@ -1038,11 +1043,6 @@
     "endTime": "17:00",
     "category": "elem",
     "color": "#16a34a"
-  },
-  "2026-12-25": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
   },
   "2026-12-04": {
     "text": "休み",
