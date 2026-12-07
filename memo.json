@@ -1,1072 +1,290 @@
 {
-  "2026-10-01": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-02": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-06": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-07": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-08": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-09": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-16": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-21": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-22": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-26": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-28": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-30": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-10-05": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-13": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-15": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-19": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-20": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-27": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-29": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-10-14": {
-    "text": "研修",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#0061fd"
-  },
-  "2026-10-23": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
-  },
+  "groups": [
+    {
+      "id": "8e67483b-85d1-4c84-8a62-1ef44df3159d",
+      "name": "吹田南小学校",
+      "collapsedSubgroups": false,
+      "subgroups": [
+        {
+          "id": "91aa2a50-88bf-4897-9955-2b93f2140655",
+          "name": "Ogólne",
+          "links": [
+            {
+              "id": "d9e420a4-8dd9-4b3d-8eed-3c661feefcbd",
+              "title": "Lista uczniow",
+              "url": "https://dariuszt007.github.io/s05"
+            },
+            {
+              "id": "fb972e02-a030-4c08-b175-87e2877a3210",
+              "title": "Dzwonki",
+              "url": "https://dariuszt007.github.io/s05suita"
+            }
+          ]
+        },
+        {
+          "id": "bb256653-a271-41c4-b8f9-4b8549762251",
+          "name": "ICT",
+          "links": [
+            {
+              "id": "972425eb-ee82-4d1b-a896-f8dc28412243",
+              "title": "ICTだより",
+              "url": "https://rebrand.ly/s05suita"
+            },
+            {
+              "id": "0bdd5fdd-c7c4-45e4-8833-aac77f845dd5",
+              "title": "パソコンクラブ",
+              "url": "https://padlet.com/dariuszaleksander/padlet-1wc3r0bnbw00yosu"
+            },
+            {
+              "id": "4fa34602-0da7-4b40-802c-3dc680988e33",
+              "title": "クイズ",
+              "url": "https://padlet.com/dariuszaleksander/padlet-ohjplxlxa4d8mjb8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62417602-bd20-4129-a954-88e58f91fb3d",
+      "name": "青山台中学校",
+      "collapsedSubgroups": false,
+      "subgroups": [
+        {
+          "id": "c1bd763a-77dc-49b3-b490-2a48ef017d70",
+          "name": "Ogólne",
+          "links": [
+            {
+              "id": "50006cb1-e300-4272-af7c-7b02596a96ea",
+              "title": "Lista uczniow",
+              "url": "https://dariuszt007.github.io/j16"
+            },
+            {
+              "id": "06c7a29d-14cc-470c-b6a2-19bff1f64162",
+              "title": "Dzwonki",
+              "url": "https://dariuszt007.github.io/j16suita"
+            }
+          ]
+        },
+        {
+          "id": "03728b92-9d86-4a87-8dc7-4d414cbe38e1",
+          "name": "ICT",
+          "links": [
+            {
+              "id": "34b343ab-68de-43d4-8c9a-330e85979e12",
+              "title": "ICTだより",
+              "url": "https://rebrand.ly/j16suita"
+            },
+            {
+              "id": "294e3ae1-c435-4db3-b050-f0929951f183",
+              "title": "Life is Tech",
+              "url": "https://lifeistech-lesson.jp/"
+            },
+            {
+              "id": "61b10cc2-8a0e-4dfe-9ee2-077bcb23dfdb",
+              "title": "Life is Tech 管理者",
+              "url": "https://prdlitlesson.b2clogin.com/prdlitlesson.onmicrosoft.com/B2C_1A_USER_EXTENSION_RP_SI_TH/oauth2/v2.0/authorize?client_id=b4999852-6607-4df4-b7fe-7465d92f1403&nonce=92091377&redirect_uri=https%3A%2F%2Fteacher.lifeistech-lesson.jp%2Fauth_oidc&response_type=code&scope=b4999852-6607-4df4-b7fe-7465d92f1403+openid+offline_access&state=eyJfcmFpbHMiOnsiZGF0YSI6eyJwcm92aWRlciI6ImF6dXJlX2FkIn0sImV4cCI6IjIwMjYtMTEtMDJUMDM6Mzg6MjAuODY5WiIsInB1ciI6Im9hdXRoX2xvZ2luX3N0YXRlIn19--a001ac2d51e40aac5ac9a860eca610843dc8f5b0"
+            },
+            {
+              "id": "69b31c51-9be9-436e-8919-4a5bff8421ec",
+              "title": "Ligi is Tech 先生",
+              "url": "https://prdlitlesson.b2clogin.com/prdlitlesson.onmicrosoft.com/B2C_1A_USER_EXTENSION_RP_SI_SD/oauth2/v2.0/authorize?client_id=b4999852-6607-4df4-b7fe-7465d92f1403&nonce=84501453&redirect_uri=https%3A%2F%2Fmember.lifeistech-lesson.jp%2Fauth_oidc&response_type=code&scope=b4999852-6607-4df4-b7fe-7465d92f1403+openid+offline_access&state=eyJfcmFpbHMiOnsiZGF0YSI6eyJwcm92aWRlciI6ImF6dXJlX2FkIn0sImV4cCI6IjIwMjYtMTEtMDJUMDM6Mzk6NTYuMzY0WiIsInB1ciI6Im9hdXRoX2xvZ2luX3N0YXRlIn19--95b643cd980b6194a4cf78bc938de50e2297e24e"
+            },
+            {
+              "id": "44f8cdee-8742-4a79-9338-29ab04e28a84",
+              "title": "クイズ",
+              "url": "https://padlet.com/dariuszaleksander/padlet-9i0d5veui2z68uhx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "696025ca-06e1-42d0-bdd6-5227f9d9e2e4",
+      "name": "学校",
+      "collapsedSubgroups": false,
+      "subgroups": [
+        {
+          "id": "d1ade72b-620e-4dbd-bb78-da2ec53e84cf",
+          "name": "Bez podgrupy",
+          "links": [
+            {
+              "id": "c71b4309-4955-4251-b2fd-7c6d1d6ad662",
+              "title": "Nauczyciele",
+              "url": "https://dariuszt007.github.io/suita/"
+            },
+            {
+              "id": "17d54411-3e0e-41ee-8f46-b9834a3e0b62",
+              "title": "PDF編集",
+              "url": "https://tools.pdf24.org/ja/"
+            },
+            {
+              "id": "a985ed52-2115-4c56-84dc-9b03e675f69d",
+              "title": "タイマー",
+              "url": "https://dariuszt007.github.io/timer/"
+            },
+            {
+              "id": "77945227-ea43-4418-b64f-55d744aa2d83",
+              "title": "ルーレット",
+              "url": "https://dariuszt007.github.io/numbers/"
+            },
+            {
+              "id": "06559d9b-17e8-42f3-a217-fc5b6c4f9db0",
+              "title": "スロットマシン",
+              "url": "https://dariuszt007.github.io/kulki_pachinko/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "834123d0-2455-4030-ba0a-1ca16d355dfa",
+      "name": "UCHIDA",
+      "collapsedSubgroups": false,
+      "subgroups": [
+        {
+          "id": "a4dbeb17-d3db-4a63-a7d0-d1be44a43c7f",
+          "name": "Bez podgrupy",
+          "links": [
+            {
+              "id": "a6d2d5da-2c2e-4b21-8d93-c7b77ddf1cb4",
+              "title": "Kalendarz ICT",
+              "url": "https://dariuszt007.github.io/ictcalendar/admin.html"
+            },
+            {
+              "id": "8e3beea7-19b9-402a-92ce-71de1f34f31a",
+              "title": "inQube momo",
+              "url": "https://dariuszt007.github.io/inqube/"
+            },
+            {
+              "id": "ae4f4235-06bd-4f3d-814f-7fdc9a201fae",
+              "title": "JobCAN",
+              "url": "https://ssl.jobcan.jp/login/mb-employee-global?redirect_to=%2Fm%2Findex"
+            },
+            {
+              "id": "0c292ee9-69a2-48b2-9497-1a93dd0c0b0d",
+              "title": "inQube",
+              "url": "https://uchida-inqube.cybozu.com/login?redirect=https%3A%2F%2Fuchida%2Dinqube%2Ecybozu%2Ecom%2Fo%2Fag%2Ecgi%3Fpage%3DDBView%26did%3D3740"
+            },
+            {
+              "id": "61d5651d-5a4a-4a90-8c52-a6cd057f8118",
+              "title": "Zmiana Planu",
+              "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=esRdBKHVT0GgB3zbHj8957w1wnwOVbdGjOVbop9oMXRUNlFPMkExVVZVUEFBUEVRTUQ0NElJMk9JNS4u"
+            },
+            {
+              "id": "01ea0152-5fd5-4d11-99f3-8a2b05843aa0",
+              "title": "SmartHR",
+              "url": "https://500445440a600d0794538046.smarthr.jp/login"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ba6c817-0118-4818-b01a-a692bc0d7823",
+      "name": "ePUB",
+      "collapsedSubgroups": false,
+      "subgroups": [
+        {
+          "id": "b2706717-9778-4f01-9fd2-216bf24047d4",
+          "name": "Bez podgrupy",
+          "links": [
+            {
+              "id": "dc6d9f2a-fa87-4e88-8c2a-73dc2a11b892",
+              "title": "Reader",
+              "url": "https://dariuszt007.github.io/book/index.html"
+            },
+            {
+              "id": "db5de3a2-2d01-4b41-832d-34fbff398f0b",
+              "title": "Panel administratora",
+              "url": "https://dariuszt007.github.io/book/admin.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outsideLinks": [
+    {
+      "id": "7eb02f24-8636-4cf3-a447-a341904c432f",
+      "title": "Notion ICT",
+      "url": "https://rebrand.ly/ict3"
+    },
+    {
+      "id": "c639cbca-d681-415b-9322-1ecf6f6920f8",
+      "title": "Zoho Mail",
+      "url": "https://accounts.zoho.jp/signin?servicename=VirtualOffice&signupurl=https://www.zoho.com/mail/signup.html&serviceurl=https://mail.zoho.jp"
+    },
+    {
+      "id": "fdf1e7f4-b1b7-4b4a-af8b-f65b35a199c0",
+      "title": "FotoDruk Pro",
+      "url": "https://dariuszt007.github.io/photo/"
+    },
+    {
+      "id": "d9234ec2-4296-4ea0-a21d-e5452f4ff17d",
+      "title": "Usuń tło zdjecia",
+      "url": "https://pixlr.com/pl/remove-background/"
+    }
+  ],
+  "currentGroupId": "__outside__",
+  "currentSubgroupId": null,
   "2026-11-02": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
+    "memo": "1h\n(2-3]  赤松先生　国語　プロジェクターでプレゼンテーションを映し、インターネットの速度を確認し、プロジェクターが正しく動作するようサポート。\n\n2h\n(2-4] 林先生　社会　プロジェクターでプレゼンテーションを映してる途中でインターネットが使えなかったので確認したところ、LANケーブルがソケットにしっかり差し込まれていないことが分かり解決しました。\n\n3h\n【3-1】AET先生　プロジェクターでクイズを映し、その後生徒たちはFormsで短いテストをしました。(プロジェクターのトラブルサポート。FormsにL-Gateログインを忘れた時にリセットしました)\n\n4h\n[1年生] 1年先生たち　体育館　生徒たちはプレゼンテーションの練習。プロジェクターでプレゼンテーションを再生し、順調に進んでいるか確認しました。\n\n5h\n[2年生] 2年先生たち　体育館　生徒たちはプレゼンテーションの練習。プロジェクターでプレゼンテーションを再生し、順調に進んでいるか確認しました。\n\n6h\n[3年生] 3年先生たち　体育館　生徒たちはプレゼンテーションの練習。プロジェクターでプレゼンテーションを再生し、順調に進んでいるか確認しました。\n\n-----\n\n\n1h\n【教頭先生】学校のホームページに学校だよりを更新しました。ファイルをWordからPDFに変換。"
   },
-  "2026-11-05": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-11-10": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-11-12": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-11-17": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-11-19": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-11-24": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-11-26": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-12-08": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-12-10": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-12-15": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-12-17": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-12-22": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2026-12-24": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
+  "2026-10-01": {
+    "memo": ""
   },
   "2026-11-04": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+    "memo": "1h\n【5-1】西野先生　社会　工場についてプレゼンテーションを作成。（PowerPointの操作サポートをしました）\n\n2h\n【4-3】延木先生　英語　先生がプロジェクターでデジタル教科書を表示して、児童がメモで答えを書く。後で、ミライシードに答えを書いて先生に送る。（ミライシードのトラブルをサポートしました。）\n\n3h\n【3-2】大八木先生　算数　コンパスで色んな円を書いて、後で写真を撮ってみんなボードに送る。（ミライシードの使い方をサポートしました）\n\n4h\n【5-3】宗田先生　算数　先生がプロジェクターを使って、分数における「共通の分母」について説明。（プロジェクターのトラブルをサポートしました。）\n\n---\n\n3h\n【延木先生】先生がインターネットなしでローカルで開けるHTMLファイルの英語クイズを作成するのをサポート。インターネットなしでHTMLファイルを開く方法を探し、「ショートカット」アプリでiPadから開ける独自のショートカットを作成しました。また、先生がAIを使ってHTMLファイルで英語のクイズを作成するのをサポートし、児童の端末でそのクイズが開けるように手伝いました。"
+  },
+  "2026-11-05": {
+    "memo": "1h\n【1-1】AET先生　英語　先生はKeynoteで作成したクイズをプロジェクターで表示しました。生徒はクイズの後、ミライシードでアンケートに答え、先生に提出しました。（プロジェクターのトラブル、ミライシードとKeynoteの操作サポートしました）\n\n2h\n【1-2】AET先生　英語　先生はKeynoteで作成したクイズをプロジェクターで表示しました。生徒はクイズの後、ミライシードでアンケートに答え、先生に提出しました。（プロジェクターのトラブル、ミライシードとKeynoteの操作サポートしました）\n\n3h\n【1-3】 大森先生　生徒は木箱を作りました。先生はプロジェクターで作業手順の動画を見せながら、木の板を切るときの安全について説明。 （プロジェクターのトラブルサポートをしました）\n\n4h\n【1年生】1年先生たち　体育館　SDGsについてプレゼンテーション練習しました。（audioとプロジェクターとインターネット接続、モバイルルータ準備サポートしました。）\n\n----\n\n1h\n1-3 パスコードリセットしました。その後で、デジタル教科書とKahoot!, Canva, Goodnotes, OneDrive設定しました。\n1-1 端末の操作できなかったので、再起動と端末クリーニングしました。デジタル教科書とKahoot!, Canva, Goodnotes, OneDrive設定しました。\n\n1h 30min\n【原田先生】ビデオのサイズを小さくしました。自分で作ったショートカットで動画を小さくしました。\n\n30min\n【青山先生】PowerPointのプレゼンテーションでビデオファイルの作成方法をお伝えしました。"
   },
   "2026-11-06": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+    "memo": "1h\n【6-1】延木先生　英語 Apple Classroom を使って、自分で作成した HTML ファイル（英語のクイズ）を送信しました。Classroom の問題対応を支援し、児童の iPad で HTML ファイルを開けるように、作成したショートカットを送るサポート。\n\n2h\n【1-2】芝本先生　児童たちは葉の写真を撮り、その後、撮った写真を見ながら紙に絵を描く。写真の撮り方をサポートしました。\n\n3h\n【6-2】延木先生　英語　英語 先生は Apple Classroom を使って、自分で作成した HTML ファイル（英語のクイズ）を送信しました。Classroom の問題対応をサポートし、児童の iPad で HTML ファイルを開けるように、作成したショートカットで手伝いました。\n\n4h\n【3-1】百々先生　タイピング練習。使えない時にキーボード交換しました。\n\n5h\n【6-3】延木先生　英語　英語 Apple Classroom を使って、自分で作成した HTML ファイル（英語のクイズ）を送信しました。Classroom の問題対応をサポートし、児童の iPad で HTML ファイルを開けるように、作成したショートカットを送るサポート。\n\n6h\n【6-4】延木先生　英語　英語 Apple Classroom を使って、自分で作成した HTML ファイル（英語のクイズ）を送信しました。Classroom の問題対応をサポートし、児童の iPad で HTML ファイルを開けるように、作成したショートカットを送るサポート。\n\n——\n\n1h\n２台の児童の端末がiOSアップデートしました。ストレージがなかったので、初期化しました。その後で、全部な必要設定戻しました。"
   },
   "2026-11-09": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+    "memo": "1h\n【1-1】西山先生　国語　Teamsにログインサポート。更新が必要な時にサポートしました。\n2h\n【4-3】橘先生　国語　タイピング練習　おすすめのページで児童がタイピングを練習しました。（キーボード交換サポートをしました）\n3h\n【3-3】山口先生　国語　Kahoot!のローマ字クイズのトラブルサポートをしました。　\n4h\n【3-1】宮脇先生　理科　先生は児童たちに質問を出し、児童たちはミライシードで答えを書いて先生に送信しました。（ミライシードの使い方や操作をサポートしました）\n5h\n【5-1】延木先生　英語　先生は児童たちに、自分の声を録音してミライシードで先生に送るという課題を出しました。（ミライシードで音声レコードを操作サポートしました）\n\n-----\n1h\n【Excel研修】先生たち　基本のExcelのFunctionについて研修。\n\n1h\n【1-1】西山先生　Canvaでプレゼンテーションを先生に送る方法と印刷方法の研修をしました。"
   },
-  "2026-11-11": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+  "2026-11-10": {
+    "memo": "1h\n【2-1】英語 　AET先生　生徒はPowerPointで、人や場所、物を英語で比べる発表を作りました。英語の文の表示や発表の操作方法をお伝えしました。\n\n2h\n【2-2】英語　AET先生　人や物を比べる：Pagesに英語の比較文を書き、友だちと読み合います。文章の入力や共有をサポートしました。\n\n3h\n【2-3】英語　AET先生　生徒はPowerPointで、人や場所、物を英語で比べる発表を作りました。英語の文の表示や発表の操作方法をお伝えしました。\n\n4h\n【2-4】英語　AET先生　生徒はPowerPointで、人や場所、物を英語で比べる発表を作りました。英語の文の表示や発表の操作方法をお伝えしました。\n\n----\n\n1h\n【教頭先生】学校だよりをWordからPDFを作成してから、ホームページに更新しました。\n\n2h\n【大曲先生】CanvaでDVDをビデオの動画編集しました。"
+  },
+  "2026-11-12": {
+    "memo": "1h\n【1-4】英語　英単語を覚える：Kahoot!で英単語と意味を選びます。クイズへの参加をサポートしました。\n2h\n【1-3】国語　物語を読む：Pagesに、登場人物の気持ちが分かる文を書きます。文字の入力や保存の方法をサポートしました。\n3h\n【1-2】家庭科　魚と野菜の料理。先生がプロジェクターでレシピとビデオを表示。プロジェクターのトラブルと接続をサポートしました。\n4h\n【1-1】国語　大切な言葉を見つける：文章を読んで、大切だと思う言葉をPagesにまとめます。文章の一部をコピーしてノートに入れる方法をお伝えしました。\n\n------\n1h\n３台生徒の端末はL-Gateパスワードとパスコードを忘れました。パスワードとパスコードをリセットしました。後でパスワードを忘れないようにショートカットのL-Gateメモ,デジタル教科書を追加しました。\n\n1h\n【大曲先生】スクールワークの課題使い方についてお伝えしました。個人研修をしました。iPadを使ってやりながらお伝えしました。\n\n\n1h\n【原田先生】ビデオが６GBあったので、小さくしました。6Gbから1.2Gbと700Mbのサイズにしました。前に作成したプログラミングのショートカットでビデオを小さくできました。\n【栗林先生】Documentsのアプリが写真やビデオなど学校フォルダにアップロードできなかったので、アプリを削除しやり直しました。その後で、もう一度サーバ接続が必要。先生が学習のパスワード覚えるために違うショートカットを追加しました。"
   },
   "2026-11-13": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+    "memo": "1h\n【3-3】大八木先生　英語　児童たちは、Canvaを使って、文字付きの画像をドラッグしながら英語で図形を学ぶ。児童達に操作のサポートをしました。\n\n2h\n【4-4】太田先生　国語　タイピング練習。キーボード交換しました。\n\n3h\n【2-3】森先生　国語　「いろいろなふね」などの説明文を読み、児童はPagesに船の写真や特徴をまとめました。写真の挿入や文字入力の方法を児童にお伝えしました。\n\n4h\n【3-3】山口先生　国語　「モチモチの木」を読み、児童は心に残った場面とその理由をPagesに書き、友達と共有しました。Apple Classroomで課題を配付し、画面共有の方法を先生にお伝えしました。\n\n5h\n【4-1】尾﨑先生　図画工作　秋の風景を題材に絵を描き、児童はCanvaで色や構図の案を作ってから作品に取り組みました。テンプレートの選び方や画像の配置方法をサポートしました。\n\n\n----\n2h\n【大八木；山口先生】授業の時Canvaで「英語の形」のゲームがあったのて、もっと簡単なゲームを作成しました。\nhttps://dariuszt007.github.io/ksztalty/"
   },
-  "2026-11-16": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+  "2026-11-11": {
+    "memo": "1h\n【3-1】社会　地域の安全を守る仕事について調べ、児童は地図や写真を使ってKeynoteにまとめました。Apple Classroomで資料を共有し、写真の配置方法をサポートしました。\n\n2h\n【1-1】図画工作　落ち葉や木の実の形・色を観察し、児童はiPadで撮影した写真を見ながら作品のアイデアを考えました。カメラの使い方と撮影時の注意点をお伝えしました。\n\n3h\n【5-1】図工　ダンボールでランドセルを作る。先生がTeamsで作り方のビデオとPDFを送りました。Teamsからダウロードするサポートをしました。\n\n4h\n【6-1】図工　ダンボールで自分の靴を作る。先生がApple Classroomでビデオと作り方を送りました。クラスルームのトラブルをサポートしました。\n\n-----\n\n3h\n【延木先生】AIで英語のショップゲームを作成。児童が自分で買い物する練習のため。（作成中）"
+  },
+  "2026-11-19": {
+    "memo": "6h \n【藤原先生】遠足の写真が入ったディスクが6枚あり、A3の用紙1ページに4×6の写真レイアウトを作成し、各写真の下にその写真の番号と説明を付けました。\n\n1h\n【教頭先生】テストために全部のイヤホンを確認しました。"
+  },
+  "2026-11-17": {
+    "memo": "1h\n【1-1】奥野先生　社会　世界の地域を調べる：Canvaで、国の場所や気候、生活についてポスターを作成。写真や地図の入れ方をサポートしました。\n\n2h\n【2-1】南先生　社会　中世の日本を学ぶ：PowerPointで、歴史の出来事を年表にする。年表に写真や説明を入れる方法をサポートしました。\n\n3h\n【1-2】上地先生　美術　形と色を考える：Canvaで、いろいろな形と色を使った作品を作る。色や形を選ぶ方法をサポートしました。\n\n4h\n【1-3】赤松先生　理科　植物を観察する：植物の写真を撮り、気づいたことをPagesに書く。写真の撮り方や入れ方をサポートしました。\n\n------\n\n1h\n2台の端末、パスワードリセットしました。その後でCanva,Kahoot!Goodnote, PowerPoint, OneDriveの設定と自動バックアップ設定しました。\n\n2h\n【藤原先生】写真の入ったDVDから各写真の下に番号を付けてA3用紙1枚にまとめる依頼。写真の枚数がとても多かったので、手作業ではできませんでした。そこで、どうやってそれを作成するか、写真の画質が良くなるようにどう印刷するかを調べました。作成方法を見つけて印刷を改善するまでに、少し時間がかかりました。(続きは次の日)"
   },
   "2026-11-18": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+    "memo": "1h\n【5-1】西野先生　国語　慣用句の意味を調べ、例文とイラストをCanvaのカードにまとめました。文字の大きさやカードの配置を調整する方法をお伝えしました。\n\n2h\n【3-2】大八木先生　図画工作　いろいろな形の紙を組み合わせて作品を作り、完成した作品をiPadで撮影しました。作品が見やすく写る向きや明るさを確認する方法をお伝えしました。\n\n3h\n【4-3】橘先生　理科　秋から冬にかけての気温や植物の様子を観察し、写真と気づいたことをPagesに記録しました。日付ごとに記録を整理する方法をお伝えしました。\n\n4h\n【5-3】宗田先生　国語　話し言葉と書き言葉の違いを比べ、同じ内容を伝える二つの文章をPagesに書きました。文章を並べて違いを見つける方法をサポートしました。\n\n-----\n\n1h\n【辻先生；薄田先生】Teamsの使い方をお伝えし、TeamsとApple Classroomの違いをお伝えしました。"
+  },
+  "2026-11-16": {
+    "memo": "1h\n【2-1】南部先生　算数　九九の学習で、Kahoot!のクイズに答え、まちがえた問題はPagesに式を書いて復習しました。クイズへの参加方法と回答結果の確認方法をサポートしました。\n\n2h\n【3-1】百々先生　算数　かけ算、わり算の問題に取り組み、Pagesに式と考え方を書いて提出しました。Apple Classroomで課題を配付、提出方法をサポートしました。\n\n3h\n【3-3】山口先生　理科　太陽の光や影の変化を調べ、観察した影の位置をiPadで撮影し、Pagesに記録しました。撮影した写真を並べて比較する方法をサポートしました。\n\n4h\n【4-4】太田先生　国語　タイピング練習。キーボード交換。\n\n5h\n【3-2】大八木先生　社会　火事からまちを守るしくみについて学び、児童は消防署や消防車の役割をKeynoteにまとめました。Apple Classroomで資料を配付し、写真を使った資料作りのサポートをしました。\n\n6h\n【6-3】岡島先生　図画工作　将来の自分をイメージした作品を作り、作品の写真と制作の工夫をKeynoteにまとめました。写真の取り込みや発表画面の作成をサポートしました。\n\n-----\n\n1h\n3台児童のiPadはiOSアップデートできないので、初期化しました。"
   },
   "2026-11-20": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+    "memo": "1h\n【3-2】大八木先生　算数　九九の答えを使ってビンゴをし、Kahoot!でも九九の問題に挑戦しました。クイズへの参加方法と回答後の結果の見方をサポートしました。\n\n2h\n【4-1】尾﨑先生　国語　タイピング練習。キーボードを交換しました。\n\n3h\n【4-2】小笠原先生　図画工作　思い出に残る場所をテーマに絵を描き、作品と題名をCanvaの紹介カードにまとめました。作品の写真を取り込み、題名や説明文を配置する方法をサポートしました。\n\n4h\n【3-3】山口先生　社会　地域の地図を見て、公共施設や交通の様子を調べ、見つけた場所をKeynoteの地図に記録しました。地図に印を付けたり、写真を追加したりする方法をサポートしました。\n\n5h\n【4-4】太田先生　国語　慣用句の意味を調べ、例文とイラストをCanvaのカードにまとめました。文字の大きさやカードの配置を調整する方法をお伝えしました。\n\n6h\n【5-2】三浦先生　英語　動物の特徴や住んでいる場所について英語で紹介し、PowerPointに写真と短い英文を入れました。写真と英文を組み合わせたスライド作りをサポートしました。\n\n------\n\n1h\n【AET先生】Canvaにログインサポートと操作をお伝えしました。"
+  },
+  "2026-11-24": {
+    "memo": "1h\n【】\n2h\n【】\n\n3h\n【】\n4h\n【】\n\n-----\n\n1h\n【】\n2h\n【】"
   },
   "2026-11-25": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
+    "memo": "1h\n【】\n2h\n【】\n\n3h\n【】\n4h\n【】\n\n-----\n\n1h\n【】\n2h\n【】"
+  },
+  "2026-11-26": {
+    "memo": "1h\n【】\n2h\n【】\n\n3h\n【】\n4h\n【】\n\n-----\n\n1h\n【】\n2h\n【】"
   },
   "2026-11-27": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-07": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-09": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-11": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-18": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-21": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-23": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-06": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-16": {
-    "text": "研修",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#0061fd"
-  },
-  "2027-01-05": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-07": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-12": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-14": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-19": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-21": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-26": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-28": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-01-13": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-15": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-18": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-20": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-22": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-29": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-27": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-25": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-08": {
-    "text": "研修",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#0061fd"
-  },
-  "2026-12-25": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
-  },
-  "2027-02-04": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-03": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-05": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-09": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-18": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-16": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-25": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-12": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-19": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-26": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-17": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-24": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-15": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-02-08": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-10": {
-    "text": "研修",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#0061fd"
-  },
-  "2027-03-01": {
-    "text": "待機日",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#d357fe"
-  },
-  "2027-03-15": {
-    "text": "待機日",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#d357fe"
-  },
-  "2027-03-02": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-31": {
-    "text": "研修",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#0061fd"
-  },
-  "2027-03-04": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-09": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-16": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-23": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-30": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-11": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-18": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-25": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-03-03": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-05": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-08": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-10": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-12": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-17": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-19": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-24": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-26": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-03-29": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2027-01-04": {
-    "text": "冬休み",
-    "location": "",
-    "isAllDay": true,
-    "startTime": "",
-    "endTime": "",
-    "category": "custom",
-    "color": "#fdc700"
-  },
-  "2026-12-28": {
-    "text": "冬休み",
-    "location": "",
-    "isAllDay": true,
-    "startTime": "",
-    "endTime": "",
-    "category": "custom",
-    "color": "#fdc700"
-  },
-  "2026-12-29": {
-    "text": "冬休み",
-    "location": "",
-    "isAllDay": true,
-    "startTime": "",
-    "endTime": "",
-    "category": "custom",
-    "color": "#fdc700"
-  },
-  "2026-12-30": {
-    "text": "冬休み",
-    "location": "",
-    "isAllDay": true,
-    "startTime": "",
-    "endTime": "",
-    "category": "custom",
-    "color": "#fdc700"
-  },
-  "2026-12-31": {
-    "text": "冬休み",
-    "location": "",
-    "isAllDay": true,
-    "startTime": "",
-    "endTime": "",
-    "category": "custom",
-    "color": "#fdc700"
-  },
-  "2026-12-14": {
-    "text": "健康診断　待機日",
-    "location": "堺筋本町駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "custom",
-    "color": "#01c7fc"
-  },
-  "2027-02-22": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-01": {
-    "text": "青山台中学校",
-    "location": "北千里駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "jhs",
-    "color": "#d97706"
-  },
-  "2027-02-02": {
-    "text": "吹田南小学校",
-    "location": "江坂駅",
-    "isAllDay": false,
-    "startTime": "08:30",
-    "endTime": "17:00",
-    "category": "elem",
-    "color": "#16a34a"
-  },
-  "2026-12-04": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
-  },
-  "2026-12-03": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
-  },
-  "2026-12-02": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
-  },
-  "2026-12-01": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
+    "memo": "1h\n【】\n2h\n【】\n\n3h\n【】\n4h\n【】\n5h\n【】\n6\n【】\n\n-----\n\n1h\n【】\n2h\n【】"
   },
   "2026-11-30": {
-    "text": "休み",
-    "category": "off",
-    "color": "#dc2626"
+    "memo": "1h\n【】\n2h\n【】\n\n3h\n【】\n4h\n【】\n5h\n【】\n6\n【】\n\n-----\n\n1h\n【】\n2h\n【】"
   }
 }
